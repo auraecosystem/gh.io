@@ -35,7 +35,7 @@ Some documents describe proposed features or external projects. They should not 
 
 ## Repository Structure
 
-```gmi
+```mkdn
 lib/
   main.dart                  Flutter HTTP album example
 
