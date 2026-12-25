@@ -3,7 +3,8 @@
 
 Experimental Flutter, web, Python, Swift, MCP, and documentation resources for the Aura ecosystem.
 
-**Website:** https://gh-io.github.io/auraecosystem/
+**Website:** 
+[ecosystem](https://gh.io/auraecosystem)
 
 ## Overview
 
